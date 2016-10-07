@@ -16,3 +16,6 @@ As well as including those, there's a couple of other things you could do as wel
 
 ## Forking
 If you are a developer, and want to lend us your knowledge, then feel free to fork the repo and make your own changes. You can even use this as a basis for your own game. We won't mind, this game is an experiment after all.
+
+If you want to lend a hand, but don't know what to do, then check out our [Issues Page](https://github.com/CompSci2k18/Arena/issues) 
+Any issues that haven't been assigned to someone are not being worked on yet, so feel free to leave a comment saying you'll fix it.
