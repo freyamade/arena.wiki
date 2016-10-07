@@ -1,0 +1,1 @@
+&copy; [@CompSci2k18/arena-dev](https://github.com/orgs/CompSci2k18/teams/arena-dev)
