@@ -26,3 +26,20 @@ NOTES:
 4. Now update your local directory by typing `git pull origin master`
 5. Next, type `git config --global user.name 'Your Username on GitHub'`
 6. Followed by `git config --global user.email 'the email you signed up on GitHub with'` 
+
+
+# Git command list
+- `init` -> Set up a new local repository
+- `clone` -> Allows you to copy another git repository
+- `add` -> Add one or more files to staging
+- `commit -m 'msg'` -> Commit any files to the HEAD of the branch, but not to the remote repo
+- `push` -> Send changes to specified branch of the remote repo
+- `status` -> List the files you've changed, marking staged files in green and unstaged in red
+- `checkout` -> Change your local working branch
+- `branch`
+    - `branch` -> List all local branches
+    - `branch -d <name>` -> Delete the local branch 'name'
+    - `branch <name>` -> Create the local branch 'name'
+- `pull` -> Pull changes from a remote branch into your current working branch
+
+## There are more but these are the important ones
