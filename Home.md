@@ -3,5 +3,5 @@
 - 10/11/16 - [v1.0b1](https://github.com/ExceptionalVoid/Arena/releases/tag/v1.0b)
 
 # Upcoming Releases
-None - We are taking a little break for exams. Ciaran might keep working though.
+[v1.0b2](https://github.com/ExceptionalVoid/Arena/milestones/2) (No release date set yet)
 
